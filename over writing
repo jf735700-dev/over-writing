@@ -1,0 +1,15 @@
+#over writing
+
+class bala:
+    def python(self):
+        print("bala is learning python")
+class vasanth (bala):
+    def python(self):
+        print("vasanth is learning python")
+        super().python()
+class lokesh(vasanth):
+    def python(self):
+        print("lokesh is learning python")
+        super().python()
+ob=lokesh()
+ob.python()
